@@ -16,6 +16,7 @@
 | Settings tab | Vesrion | CPU %     | Status          |
 |--------------|---------|-----------|-----------------|
 | ⚙️ Widgets  | **0.5** | **4.620** | **🔴 Need Fix** |
+| ⚙️ Widgets  | 0.6     | 0.000     | 🟢 Good         |
 | ⚙️ Theme    | 0.5     | 0.000     | 🟢 Good         |
 | ⚙️ Region   | 0.5     | 0.000     | 🟢 Good         |
 | ⚙️ Advanced | 0.5     | 0.000     | 🟢 Good         |
