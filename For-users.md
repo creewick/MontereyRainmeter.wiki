@@ -1,3 +1,4 @@
+# Widgets
 ## Common info
 
 Widget is an small desktop application that provides some visual information
