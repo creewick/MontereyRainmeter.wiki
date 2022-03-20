@@ -7,6 +7,7 @@
 | 🕒 Clock            | 0.5     | 0.000     | 🟢 Good         |
 | 🗓️ Calendar         | 0.5     | 0.000     | 🟢 Good         |
 | 🎵 Music            | 0.5     | 1.560     | 🟡 Not OK       |
+| 🎵 Music            | 0.6     | 1.280     | 🟡 Not OK       |
 | ☀️ Weather          | 0.5     | 0.000     | 🟢 Good         |
 | 📊 Activity Monitor | 0.5     | 0.160     | 🟢 Good         |
 | 📜 Notes            | 0.5     | 0.000     | 🟢 Good         |
