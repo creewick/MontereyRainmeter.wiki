@@ -1,7 +1,7 @@
 > ### If your problem is not described on this page, you can:
 > - [Open an Issue](https://github.com/creewick/MontereyRainmeter/issues/new/choose)
 > - [Post on our Rainmeter forum page](https://forum.rainmeter.net/viewtopic.php?t=40206)
-> - [Post on DeviantArt page](https://www.deviantart.com/creewick/art/Monterey-Rainmeter-0-5-910165038)
+> - [Post on our DeviantArt page](https://www.deviantart.com/creewick/art/Monterey-Rainmeter-0-5-910165038)
 
 # ☀️ Weather widget
 
