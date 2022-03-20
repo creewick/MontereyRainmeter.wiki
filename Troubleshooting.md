@@ -26,7 +26,7 @@ This error significates that you have problems with location you've selected. Th
   - Open `Rainmeter\Skins\Monterey\@Resources\Variables\Weather.inc` with any text editor
   - Paste your values after `Latitude=` and `Longitude=` respectively, then **Save**
 
-### Error 429
+## Error 429
 
 This error significates that API key you're using is out of it's daily limit.
 
