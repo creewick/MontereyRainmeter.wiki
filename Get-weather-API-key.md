@@ -6,6 +6,8 @@
 
 Go to [this page](https://home.openweathermap.org/users/sign_up) and register a new account or sign in, if you're already have one
 
+<img src="https://github.com/creewick/MontereyRainmeter/blob/main/@Resources/Images/Banners/WeatherAPI1.png?raw=true" width="50%"/>
+
 You can left "Company" input blank, and in "Purpose" input select "Weather widget or app"
 
 ## 2. Confirm your e-mail address
@@ -17,6 +19,8 @@ Open it and click on the confirmation link
 ## 3. Get your API key
 
 Go to your [API keys](https://home.openweathermap.org/api_keys) page and copy your key
+
+<img src="https://github.com/creewick/MontereyRainmeter/blob/main/@Resources/Images/Banners/WeatherAPI2.png?raw=true" width="50%"/>
 
 ## 4. Paste the key in the widget
 
