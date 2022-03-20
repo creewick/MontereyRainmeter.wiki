@@ -28,6 +28,16 @@ This error significates that you have problems with location you've selected. Th
 
 ### Error 429
 
-This error significates that API key you're using is out of it's daily limit
+This error significates that API key you're using is out of it's daily limit.
 
-- Wait until tommorow when widget will start to work
+OpenWeatherApp has a limit for its API keys as 1000 requests per day <br/>
+
+By default, all Monterey Rainmeter users share the same API key <br/>
+The key's limit is not enough for handling requests from all users, <br/>
+so after the limit is exceeded, they'll see this error
+
+Here's what you can do:
+
+- Wait until tomorrow when widget will start working again
+- [Get your own API key](https://github.com/creewick/MontereyRainmeter/wiki/Get-weather-API-key)
+
