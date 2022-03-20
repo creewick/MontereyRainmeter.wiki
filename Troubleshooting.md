@@ -30,7 +30,7 @@ This error significates that you have problems with location you've selected. Th
 
 This error significates that API key you're using is out of it's daily limit.
 
-OpenWeatherApp has a limit for its API keys as 1000 requests per day <br/>
+Monterey Rainmeter uses OpenWeatherApp that has a limit for its API keys as 1000 requests per day <br/>
 
 By default, all Monterey Rainmeter users share the same API key <br/>
 The key's limit is not enough for handling requests from all users, <br/>
