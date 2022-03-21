@@ -39,5 +39,5 @@ so after the limit is exceeded, they'll see this error
 Here's what you can do:
 
 - Wait until tomorrow when widget will start working again
-- [Get your own API key](https://github.com/creewick/MontereyRainmeter/wiki/Get-weather-API-key)
+- [Create a personal API key](https://github.com/creewick/MontereyRainmeter/wiki/Get-weather-API-key)
 
