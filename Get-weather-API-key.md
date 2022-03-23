@@ -27,3 +27,7 @@ Go to your [API keys](https://home.openweathermap.org/api_keys) page and copy yo
 Right-click weather widget and select "Edit "Weather""
 
 Click the input under "OpenWeatherMap API key" and paste the key. Click Save
+
+> ### Attention!
+> If you going to use this API key for another skins,
+> keep in mind that it would only work if the skins uses OpenWeatherMap as forecast provider!
