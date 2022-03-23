@@ -41,3 +41,10 @@ Here's what you can do:
 - Wait until tomorrow when widget will start working again
 - [Create a personal API key](https://github.com/creewick/MontereyRainmeter/wiki/Get-weather-API-key)
 
+## Error: No Internet connection
+
+This error may rarely occur due to the [WebParser process being hung](https://forum.rainmeter.net/viewtopic.php?f=5&t=26117&p=136507&p136507#p136507).
+You can try to:
+
+- Restart Rainmeter (Ctrl-click any widget, select Rainmeter, select Quit)
+- Check your firewall and antivirus options
