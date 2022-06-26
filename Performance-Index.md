@@ -1,6 +1,6 @@
 > ### Disclaimer
 >
-> All numbers listed had been achieved using Windows **System Monitor**, % Processor Usage counter on a machine with **Intel Core i5-3570** CPU @ 2 x 3.4 GHz
+> All numbers listed had been achieved using Windows **System Monitor**, % Processor Usage counter on a machine with **Intel Core i5-3570** CPU @ 4 x 3.4 GHz
 
 <table>
     <thead>
@@ -137,6 +137,31 @@
             <td>🟢 0</td>
             <td>🟢 0</td>
             <td>🟢 24.8 </td>
+        </tr>
+        <tr>
+            <td rowspan=4 align="center"><img src="https://github.com/creewick/MontereyRainmeter/blob/main/@Resources/Images/Icons/Music.png"/><br>Music</td>
+            <td>Small</td>
+            <td>🟢 0.13</td>
+            <td>🟢 0.04</td>
+            <td>🟢 15.0 </td>
+        </tr>
+        <tr>
+            <td>Medium</td>
+            <td>🟢 0.15</td>
+            <td>🟢 0.07</td>
+            <td>🟢 22.0</td>
+        </tr>
+        <tr>
+            <td>Wide</td>
+            <td>🟢 0.25</td>
+            <td>🟢 0.17</td>
+            <td>🟢 24.5</td>
+        </tr>
+        <tr>
+            <td>Large</td>
+            <td>🟢 0.65</td>
+            <td>🟢 0.31</td>
+            <td>🟢 20.8</td>
         </tr>
     </tbody>
 </table>
