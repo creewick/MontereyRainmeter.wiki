@@ -8,7 +8,7 @@
             <th>Widget</th>
             <th>Size</th>
             <th>CPU, %</th>
-            <th>CPU, % 🔋</th>
+            <th>CPU,🔋</th>
             <th>RAM, MB</th>
         </tr>
     </thead>
@@ -77,7 +77,7 @@
             <td>🟢 50.6 </td>
         </tr>
         <tr>
-            <td>Medium</td>
+            <td>Wide</td>
             <td>🟡 2.18</td>
             <td>🟢 0.58</td>
             <td>🟢 54.2 </td>
@@ -87,6 +87,56 @@
             <td>🟡 3.09</td>
             <td>🟢 0.71</td>
             <td>🟢 57.0 </td>
+        </tr>
+        <tr>
+            <td rowspan=4 align="center"><img src="https://github.com/creewick/MontereyRainmeter/blob/main/@Resources/Images/Icons/Notes.png"/><br>Notes</td>
+            <td>Small</td>
+            <td>🟢 0</td>
+            <td>🟢 0</td>
+            <td>🟢 19.1</td>
+        </tr>
+        <tr>
+            <td>Medium</td>
+            <td>🟢 0</td>
+            <td>🟢 0</td>
+            <td>🟢 19.6 </td>
+        </tr>
+        <tr>
+            <td>Wide</td>
+            <td>🟢 0</td>
+            <td>🟢 0</td>
+            <td>🟢 18.9 </td>
+        </tr>
+        <tr>
+            <td>Large</td>
+            <td>🟢 0</td>
+            <td>🟢 0</td>
+            <td>🟢 19.4 </td>
+        </tr>
+        <tr>
+            <td rowspan=4 align="center"><img src="https://github.com/creewick/MontereyRainmeter/blob/main/@Resources/Images/Icons/Reminders.png"/><br>Remidners</td>
+            <td>Small</td>
+            <td>🟢 0</td>
+            <td>🟢 0</td>
+            <td>🟢 8.7 </td>
+        </tr>
+        <tr>
+            <td>Medium</td>
+            <td>🟢 0</td>
+            <td>🟢 0</td>
+            <td>🟢 23.3 </td>
+        </tr>
+        <tr>
+            <td>Wide</td>
+            <td>🟢 0</td>
+            <td>🟢 0</td>
+            <td>🟢 23.5 </td>
+        </tr>
+        <tr>
+            <td>Large</td>
+            <td>🟢 0</td>
+            <td>🟢 0</td>
+            <td>🟢 24.8 </td>
         </tr>
     </tbody>
 </table>
