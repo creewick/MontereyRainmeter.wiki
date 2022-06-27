@@ -6,8 +6,6 @@
 
 ## For devs
 
-**[Documentation](https://github.com/creewick/MontereyRainmeter/wiki/Documentation)**
-
 <details>
 <summary><a href="https://github.com/creewick/MontereyRainmeter/wiki/Widgets"><b>Widgets</b></a></summary>
 </details>
