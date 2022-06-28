@@ -6,16 +6,18 @@
 
 ## For devs
 
-**[Widgets](https://github.com/creewick/MontereyRainmeter/wiki/Widgets)**
+**[Documentation](https://github.com/creewick/MontereyRainmeter/wiki/Documentation)**
 
-**[Extras](https://github.com/creewick/MontereyRainmeter/wiki/Extras)**
+- **[Widgets](https://github.com/creewick/MontereyRainmeter/wiki/Widgets)**
 
-**[Includes](https://github.com/creewick/MontereyRainmeter/wiki/Includes)**
+- **[Extras](https://github.com/creewick/MontereyRainmeter/wiki/Extras)**
 
-**[Sizes](https://github.com/creewick/MontereyRainmeter/wiki/Sizes)**
+- **[Includes](https://github.com/creewick/MontereyRainmeter/wiki/Includes)**
 
-**[Themes](https://github.com/creewick/MontereyRainmeter/wiki/Themes)**
+- **[Sizes](https://github.com/creewick/MontereyRainmeter/wiki/Sizes)**
 
-**[Variables](https://github.com/creewick/MontereyRainmeter/wiki/Variables)**
+- **[Themes](https://github.com/creewick/MontereyRainmeter/wiki/Themes)**
 
-**[Localisations](https://github.com/creewick/MontereyRainmeter/wiki/Localisations)**
+- **[Variables](https://github.com/creewick/MontereyRainmeter/wiki/Variables)**
+
+- **[Localisations](https://github.com/creewick/MontereyRainmeter/wiki/Localisations)**
