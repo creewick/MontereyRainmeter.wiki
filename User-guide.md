@@ -1,6 +1,6 @@
 ## Widget
 
-Widget is a small desktop application that provides some visual information.
+Widget is a small interactive window that provides some visual information.
 
 Widget can be interactive to mouse clicks, for example, Clock widget opens a Clock app when double-clicked.
 
