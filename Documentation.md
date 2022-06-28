@@ -1,4 +1,4 @@
-This skin suite is running on Rainmeter. Check their [manual](https://docs.rainmeter.net/manual/) if you haven't created a Rainmeter skin before.
+This skin suite is running on Rainmeter. Check their [manual](https://docs.rainmeter.net/manual/) if you haven't created a Rainmeter skin before. All the information below is described in an assumption that you have read the manual
 
 ## Getting started
 
