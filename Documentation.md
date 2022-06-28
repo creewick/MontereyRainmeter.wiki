@@ -22,3 +22,5 @@ The next sections, [Sizes](https://github.com/creewick/MontereyRainmeter/wiki/Si
 [Variables](https://github.com/creewick/MontereyRainmeter/wiki/Variables) section provides information on where to store your widget's variables and what global variable the suite provides
 
 [Localisations](https://github.com/creewick/MontereyRainmeter/wiki/Localisations) section contains information on where to store your locale strings
+
+If you have any questions, fell free to create an issue and describe your problem
