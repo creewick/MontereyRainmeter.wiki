@@ -1,9 +1,6 @@
-Widget is a small interactive window that provides some visual information. 
-
 ## Files and Folders
 
-Each widget is stored in a folder that matches it's name, inside `Monterey\Widgets\` 
-
+Each widget is stored in a folder that matches it's name, inside `Monterey\Widgets\` <br/>
 Each widget size is a separate `.ini` file in that folder, with a name that matches it's size/state.
 
 Generally, your folder will look like:
@@ -21,8 +18,7 @@ Monterey\Widgets\YourWidgetName
 
 ### Use predefined modules
 
-Widgets have a modular structure. You can import predefined modules from `#@#/Scripts/Includes/` or create your own modules in that directory.
-
+Widgets have a modular structure. You can import predefined modules from `#@#/Scripts/Includes/` or create your own modules in that directory.<br/>
 For a basic widget you'll only need to import `Widget.inc`. It also requires you to fill `WidgetName` and `WidgetSize` variables.
 
 So, the minimal working `.ini` file would look like:
@@ -38,7 +34,8 @@ You'll find information about other modules in the [Includes](https://github.com
 
 ### Store script file
 
-If your `.ini` files have some repeated code, you can create an `.inc` file in this folder: `Monterey/@Resources/Scripts/Widgets/`. The file name should match your widget's name.
+If your `.ini` files have some repeated code, you can create an `.inc` file in this folder: `Monterey/@Resources/Scripts/Widgets/`. <br/>
+The file name should match your widget's name.
 
 Then you can import this file to your `.ini`s. 
 
@@ -50,7 +47,8 @@ The list of all variables is located in [Variables](https://github.com/creewick/
 
 ### Store variables file
 
-If you need to store some variables for your widget, create an `.inc` file in this folder: `Monterey/@Resources/Variables/`. The file name should match your widget's name.
+If you need to store some variables for your widget, create an `.inc` file in this folder: `Monterey/@Resources/Variables/`. <br/>
+The file name should match your widget's name.
 
 If you created a variables file, remember to add it's path into `Monterey/Variables.txt` so these variables would save between suite's updates
 
@@ -60,10 +58,8 @@ If you need to store some images or sounds, put them into `/Monterey/@Resources/
 
 ## Localization
 
-If you need to display some text on your widget, remember to use localization files.
-
-Inside each folder in `Monterey/Languages/` search for `Widget/` subfolder and create an `.inc` file that matches your widget's name
-
+If you need to display some text on your widget, remember to use localization files. <br/>
+Inside each folder in `Monterey/Languages/` search for `Widget/` subfolder and create an `.inc` file that matches your widget's name.<br/>
 Put all your strings of text as variables with a key started with `t` prefix, ex. `tAppearence=Оформление`
 
 ## Guidelines
