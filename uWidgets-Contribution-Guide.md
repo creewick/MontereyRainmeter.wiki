@@ -1,6 +1,6 @@
 ## Introduction
 
-uWidget is a continuation of the MontereyRainmeter project. It is a .NET application that will able the user to set widgets on their desktop.
+uWidget is a continuation of the MontereyRainmeter project. It is a C# solution, built using .NET Core 6 and the WPF framework.
 
 This guide will provide all the information you need to contribute your custom widget to our application.
 
@@ -20,14 +20,14 @@ This guide will provide all the information you need to contribute your custom w
 
 ## Solution Structure
 
-`uWidget` solution contains of two main projects:
-- `uWidget` project is a WPF application. Consider it as an entry point for the whole application.
+`uWidgets` solution contains of two main projects:
+- `uWidgets` project is a WPF application. Consider it as an entry point for the whole application.
 - `Shared` project is a class library. It contains classes and interfaces that may be useful for building custom widgets.
 
 ### Settings
 
 There are two .json files the project uses to store settings:
-- `appSettings.json` contains application's settings. You can access it by using `IAppSettingsProvider`.
+- `appSettings.json` contains application's settings, ex. current theme and language. You can access it by using `IAppSettingsProvider`.
 - `layout.json` contains an array, where each element represents widget's layout and settings. You can access your widget's settings by using `IWidgetSettingsProvider`.
 
 ## Widget Development
@@ -70,4 +70,40 @@ public partial class DigitalClock : UserControl
 
 ### Settings
 
-You project must contain exactly one Settings class, inherited from the `WidgetSettings` class.
+Your project must contain exactly one Settings class, inherited from the `WidgetSettings` class.
+
+Here's example of Settings class:
+```
+public class ClockSettings : WidgetSettings
+{
+    public bool ShowSeconds { get; set; }
+    public bool ShowAmPm { get; set; }
+}
+```
+
+These settings will be stored in `layout.json` class, and you will be able to access them using `IWidgetSettingsProvider`
+
+### ViewModel
+
+Your project must contain exactly one ViewModel class, implementing `INotifyPropertyChanged` interface.
+
+#### Data Binding
+
+ViewModel class represents current state of the widgets. This class is also used in Data Binding.
+
+That means, you can access any property you had described in that class, from your `.xaml` view, like this:
+
+`ClockViewModel.cs`
+```
+```
+
+You can access application's and widget's settings using `IAppSettingsProvider` and `IWidgetSettignsProvider`, like this:
+```
+public class ClockViewModel : INotifyPropertyChanged
+{
+    public ClockViewModel(IAppSettingsProvider appSettingsProvider, IWidgetSettingsProvider widgetSettingsProvider)
+    {
+        // Your logic here
+    }
+}
+```
