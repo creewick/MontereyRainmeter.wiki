@@ -38,6 +38,8 @@ Reflection is used while constructing widgets, so there's some limitations:
 - Class that inherits `UserControl` and named `<WidgetSettings.Subtype>` must exist in that assembly
 - Class that implements `INotifyPropertyChanged` must exist in that assembly
 
+`Widget` is a base class that wraps UserControls from the Dll assembly, showing its content.
+`Widget` is responsible for all interactions, ex. context menu, resizing, moving.
 
 ## Understanding the widget structure
 
